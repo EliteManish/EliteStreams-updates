@@ -1,0 +1,7 @@
+{
+  "versionName": "3.2.1",
+  "versionCode": 8,
+  "forceUpdate": false,
+  "changelog": "\u2022 New JioHotstar API with fixed Hotstar playback headers\n\u2022 Added Vzy provider (DASH/HLS + ClearKey)\n\u2022 Removed Bigg Boss and Zee5 Worldwide providers\n\u2022 Updated Telegram channel to @elitexstreams\n\u2022 R8 optimized build - smaller app size (~5.3 MB)",
+  "downloadUrl": "https://github.com/EliteManish/EliteStreams-updates/releases/download/v3.2.1/EliteStreams.apk"
+}
